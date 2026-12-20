@@ -111,5 +111,5 @@
 <h4 align="center">Made with ❤️ by Sunil</h4>
 
 <p align="right">
-  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-↑-blue" alt="Back to top" /></a>
+  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-%E2%86%91-blue" alt="Back to top" /></a>
 </p>
