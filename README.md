@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello,+World!+👋🏻;+I'm+Sunil+Rathod!" alt="Hello, World! I'm Sunil Rathod!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello,+World!+%F0%9F%91%8B%F0%9F%8F%BB;I%27m+Sunil+Rathod!" alt="Hello, World! I'm Sunil Rathod!" />
 </h1>
 
 <h3 align="center">AI-Driven Full Stack Developer & Open Source Contributor</h3>
